@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Anu 👋
 
-<!--
-**anufa2122-star/anufa2122-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.E Computer Science and Engineering Student
 
-Here are some ideas to get you started:
+💻 Passionate about Web Development and Full Stack Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- HTML
+- CSS
+- JavaScript
+- Full Stack Development
+
+⚡ Experience:
+- Completed 1-month Internship in Embedded Systems
+
+📌 Skills:
+- Programming: Python, Java, SQL
+- Web: HTML, CSS, JavaScript
+- Database: SQL
+
+🚀 Portfolio:
+https://anu-portfolio-kappa.vercel.app/
+
+✨ Always learning and building new projects!
